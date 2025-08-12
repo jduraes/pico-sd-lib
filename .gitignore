@@ -1,0 +1,23 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Generated files
+*.uf2
+*.bin
+*.elf
+*.hex
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.tmp
